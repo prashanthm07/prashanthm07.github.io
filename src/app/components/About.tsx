@@ -13,11 +13,12 @@ export function About() {
   ];
 
   return (
-    <section id="about" className="bg-muted/30">
+    <section id="about" className="section-rule bg-muted/35">
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-16 sm:py-24">
-        <h2 className="text-2xl sm:text-3xl font-semibold mb-3 sm:mb-4 text-foreground">About Me</h2>
+        <div className="eyebrow text-primary mb-3">03 / THE PERSON BEHIND THE SYSTEMS</div>
+        <h2 className="text-2xl sm:text-4xl font-semibold mb-8 sm:mb-10 text-foreground">About Me</h2>
 
-        <div className="max-w-[800px]">
+        <div className="max-w-[900px]">
           <p className="text-base sm:text-lg text-muted-foreground mb-4 sm:mb-6 leading-relaxed">
             I'm a Full Stack Software Engineer with 5+ years of experience building production-grade
             applications, cloud-native systems, and AI-powered platforms.
@@ -29,15 +30,15 @@ export function About() {
             RAG systems, and agentic workflows.
           </p>
 
-          <div className="mb-6 sm:mb-8">
-            <h3 className="text-lg sm:text-xl font-medium mb-2 text-foreground">Current Focus</h3>
+          <div className="mb-8 sm:mb-10 border-l-2 border-primary pl-4 sm:pl-5">
+            <h3 className="eyebrow text-primary mb-2">Current Focus</h3>
             <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
               Full Stack Engineering and AI Engineering - building intelligent systems that solve real-world problems
             </p>
           </div>
 
           <div>
-            <h3 className="text-lg sm:text-xl font-medium mb-4 sm:mb-6 text-foreground">Career Timeline</h3>
+            <h3 className="eyebrow text-primary mb-4 sm:mb-6">Career Timeline</h3>
             <div className="space-y-4 sm:space-y-6">
               {timeline.map((item) => (
                 <div key={item.year} className="flex flex-col sm:flex-row gap-2 sm:gap-6">

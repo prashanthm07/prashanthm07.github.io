@@ -35,14 +35,15 @@ const skillCategories = [
 
 export function Skills() {
   return (
-    <section id="skills" className="max-w-[1200px] mx-auto px-4 sm:px-6 py-16 sm:py-24">
-      <h2 className="text-2xl sm:text-3xl font-semibold mb-3 sm:mb-4 text-foreground">Technical Skills</h2>
-      <p className="text-sm sm:text-base text-muted-foreground mb-8 sm:mb-12 max-w-[700px]">Technologies and tools I work with</p>
+    <section id="skills" className="section-rule max-w-[1200px] mx-auto px-4 sm:px-6 py-16 sm:py-24">
+      <div className="eyebrow text-primary mb-3">02 / TOOLKIT</div>
+      <h2 className="text-2xl sm:text-4xl font-semibold mb-3 text-foreground">Technical Skills</h2>
+      <p className="text-sm sm:text-base text-muted-foreground mb-8 sm:mb-12 max-w-[700px]">The tools I reach for when the problem is real.</p>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-border">
         {skillCategories.map((category) => (
-          <div key={category.title} className="p-4 sm:p-6 bg-card border border-border rounded-lg hover:border-primary/50 transition-colors">
-            <div className="flex items-center gap-3 mb-3 sm:mb-4">
+          <div key={category.title} className="p-4 sm:p-6 bg-card/60 border-r border-b border-border hover:bg-accent/30 transition-colors">
+            <div className="flex items-center gap-3 mb-4 sm:mb-5">
               <category.icon className="w-5 h-5 sm:w-6 sm:h-6 text-primary" />
               <h3 className="text-base sm:text-lg font-medium text-foreground">{category.title}</h3>
             </div>
@@ -50,7 +51,7 @@ export function Skills() {
               {category.skills.map((skill) => (
                 <span
                   key={skill}
-                  className="px-2 sm:px-3 py-1 bg-muted text-muted-foreground text-xs sm:text-sm rounded"
+                  className="px-2 sm:px-3 py-1 bg-muted text-muted-foreground text-xs sm:text-sm rounded-sm"
                 >
                   {skill}
                 </span>

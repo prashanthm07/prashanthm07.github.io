@@ -34,12 +34,18 @@ export function Navigation() {
     { label: 'Projects', action: () => scrollToSection('projects') },
     { label: 'Blog', to: '/blog' },
     { label: 'About', action: () => scrollToSection('about') },
-    { label: 'Contact', action: () => scrollToSection('contact') },
+    // { label: 'Contact', action: () => scrollToSection('contact') },
   ];
 
   return (
-    <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
-      <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+    <nav className="sticky top-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
+      <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+        <button
+          onClick={() => scrollToSection('home')}
+          className="font-mono text-sm font-bold tracking-tight text-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
+        >
+          PM<span className="text-primary">.</span>
+        </button>
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center gap-6 lg:gap-8">
           {navLinks.map((link) =>
@@ -47,7 +53,7 @@ export function Navigation() {
               <Link
                 key={link.label}
                 to={link.to}
-                className="text-foreground hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded px-1"
+                className="text-xs font-medium text-foreground hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded px-1"
               >
                 {link.label}
               </Link>
@@ -55,7 +61,7 @@ export function Navigation() {
               <button
                 key={link.label}
                 onClick={link.action}
-                className="text-foreground hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded px-1"
+                className="text-xs font-medium text-foreground hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded px-1"
               >
                 {link.label}
               </button>
@@ -75,7 +81,7 @@ export function Navigation() {
         {/* Right Side Icons */}
         <div className="flex items-center gap-3 sm:gap-4">
           <a
-            href="https://github.com"
+            href="https://github.com/prashanthm07"
             target="_blank"
             rel="noopener noreferrer"
             className="text-foreground hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded p-1"
@@ -84,8 +90,8 @@ export function Navigation() {
             <Github className="w-5 h-5" />
           </a>
           <a
-            href="https://linkedin.com"
-            target="_blank"
+            href="https://www.linkedin.com/in/prashanthmangipudi/"
+            target="https://www.linkedin.com/in/prashanthmangipudi/"
             rel="noopener noreferrer"
             className="text-foreground hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded p-1"
             aria-label="LinkedIn"

@@ -1,0 +1,95 @@
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	background-image: linear-gradient(rgba(23, 23, 23, 0.035) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(23, 23, 23, 0.035) 1px, transparent 1px);
+	background-size: 32px 32px;
+}
+
+::selection {
+	background: #f05a28;
+	color: #fffdf8;
+}
+
+.eyebrow {
+	font-family: 'Space Mono', 'Courier New', monospace;
+	font-size: 0.7rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.section-rule {
+	border-top: 1px solid var(--border);
+}
+
+.hero-streams {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+	overflow: hidden;
+	display: flex;
+	justify-content: space-between;
+	padding: 0 2%;
+	pointer-events: none;
+	opacity: 0.1;
+	mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
+}
+
+.hero-stream {
+	color: var(--primary);
+	font-family: 'Space Mono', 'Courier New', monospace;
+	font-size: clamp(0.55rem, 1vw, 0.75rem);
+	line-height: 2.2;
+	white-space: pre;
+	writing-mode: vertical-rl;
+	animation: signal-drift 16s linear infinite;
+}
+
+.hero-stream-2,
+.hero-stream-6 { animation-duration: 21s; animation-delay: -8s; }
+.hero-stream-3,
+.hero-stream-7 { animation-duration: 18s; animation-delay: -12s; }
+.hero-stream-4,
+.hero-stream-8 { animation-duration: 24s; animation-delay: -4s; }
+
+@keyframes signal-drift {
+	from { transform: translateY(-28%); }
+	to { transform: translateY(28%); }
+}
+
+@keyframes hero-reveal {
+	from { opacity: 0; transform: translateY(18px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-reveal {
+	animation: hero-reveal 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-delay-1 { animation-delay: 80ms; }
+.hero-delay-2 { animation-delay: 180ms; }
+.hero-delay-3 { animation-delay: 300ms; }
+.hero-delay-4 { animation-delay: 420ms; }
+.hero-delay-5 { animation-delay: 560ms; }
+
+@keyframes status-pulse {
+	0%, 100% { box-shadow: 0 0 0 0 rgba(240, 90, 40, 0.32); }
+	50% { box-shadow: 0 0 0 5px rgba(240, 90, 40, 0); }
+}
+
+.status-pulse {
+	width: 7px;
+	height: 7px;
+	border-radius: 999px;
+	background: var(--primary);
+	animation: status-pulse 2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+	.hero-reveal,
+	.status-pulse,
+	.hero-stream { animation: none; }
+}

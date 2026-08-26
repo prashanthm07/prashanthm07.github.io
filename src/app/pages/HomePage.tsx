@@ -15,7 +15,7 @@ export function HomePage() {
       {/* <AIWork /> */}
       <Skills />
       <About />
-      <Contact />
+      {/* <Contact /> */}
     </>
   );
 }
